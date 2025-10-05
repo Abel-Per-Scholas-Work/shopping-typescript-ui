@@ -4,7 +4,8 @@ import DigitalProduct from "./models/DigitalProduct";
 import Product from "./models/Product";
 import { getSKU } from "./utils/helpers";
 
-//
+//variables
+const allProducts: Product[] = [];
 
 //form Inputs
 const form = document.querySelector("#addProduct") as HTMLFormElement;
@@ -32,4 +33,8 @@ form.addEventListener("submit", (e: SubmitEvent) => {
 			Number(specific.value)
 		);
 	}
+	//add the product to the list
+	allProducts.push(newProduct);
+	console.log(allProducts);
+	form.reset();
 });
