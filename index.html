@@ -13,7 +13,50 @@
 			defer></script>
 	</head>
 	<body>
-		<h1>Junior Mall</h1>
+		<header class="container text-center fw-bold pt-6">
+			<h1>Junior Mall</h1>
+		</header>
+		<section id="utility" class="container">
+			<div class="row">
+				<div class="col-12">
+					<form id="addProduct">
+						<div class="mb-3">
+							<label for="productName" class="form-label">Name</label>
+							<input type="text" class="form-control" id="productName" />
+						</div>
+						<div class="mb-3">
+							<label for="productPrice" class="form-label">Price</label>
+							<input
+								type="number"
+								min="1"
+								class="form-control"
+								id="productPrice" />
+						</div>
+						<div class="mb-3">
+							<label for="productType" class="form-label">Type</label>
+							<select
+								class="form-select"
+								id="productType"
+								aria-label="Default select example">
+								<option selected>Physical Product</option>
+								<option value="1">Digital Product</option>
+							</select>
+						</div>
+						<div class="mb-3">
+							<label for="productSpecific" class="form-label"
+								>Specifics(Weight/Filesize)</label
+							>
+							<input
+								type="number"
+								min="1"
+								class="form-control"
+								id="productSpecific" />
+						</div>
+					</form>
+				</div>
+			</div>
+		</section>
+
 		<script type="module" src="/src/main.ts"></script>
 	</body>
 </html>
